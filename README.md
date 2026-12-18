@@ -23,9 +23,9 @@ Desarrollo soluciones que conectan **inteligencia artificial, software y automat
 | [Detector de placas](https://github.com/ju26319/app-ia) | Pipeline de detección de placas y lectura de texto con visión artificial. | Python, YOLOv8, Claude Vision, Streamlit |
 | [ANCO – Inspección de lotes](https://github.com/ju26319/appiagerencia) | Aplicación de apoyo a inspección de conservas, clasificación de defectos y muestreo de calidad. | Python, Streamlit, IA, ISO 2859-1 |
 | [Raíces de Paz IA](https://github.com/ju26319/aplicacioncompetencia) | Experiencia interactiva con chatbot y guía por voz para una propuesta cultural. | Streamlit, IA, voz |
-| [Inteligencia artificial](https://github.com/ju26319/inteligencia-artificial) | Repositorio privado de formación y experimentación. | IA |
+| [Análisis de contaminación ambiental](https://github.com/ju26319/proyecto-contaminacion-ambiental) | Exploración de series temporales de SO₂ y comparación de modelos ARIMA y SimpleRNN. | Python, pandas, statsmodels, Keras |
 
-Otros desarrollos incluyen prototipos con ESP32, robótica móvil, control de servomotores y automatización de procesos. La documentación de cada proyecto se irá ampliando a medida que se validen sus versiones y resultados.
+Otros desarrollos incluyen un zoológico interactivo en C++ para practicar programación orientada a objetos, además de prototipos con ESP32, robótica móvil, control de servomotores y automatización de procesos. La documentación de cada proyecto se irá ampliando a medida que se validen sus versiones y resultados.
 
 ## Formación y reconocimientos
 
