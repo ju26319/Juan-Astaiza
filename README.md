@@ -9,6 +9,10 @@ Desarrollo soluciones que conectan **inteligencia artificial, software y automat
 - LinkedIn: https://www.linkedin.com/in/juan-andres-astaiza-urbano-671729337
 - Correo: juanastaiza2007@gmail.com
 
+## Sitio web
+
+El portafolio web está disponible en el repositorio como `index.html`. Se publica mediante GitHub Pages desde la rama `main` usando GitHub Actions. Una vez habilitado Pages en la configuración del repositorio, cada actualización de `main` desplegará el sitio automáticamente.
+
 ## Áreas de trabajo
 
 - **IA y visión artificial:** Python, YOLOv8, OCR, modelos de visión y procesamiento de imágenes.
