@@ -24,7 +24,7 @@ El portafolio web está disponible en el repositorio como `index.html`. Se publi
 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
-| [Detector de placas](https://github.com/ju26319/app-ia) | Pipeline de detección de placas y lectura de texto con visión artificial. | Python, YOLOv8, Claude Vision, Streamlit |
+| [Detector de placas](https://github.com/ju26319/app-ia) | Detección de placas con YOLOv8 y reconocimiento OCR seleccionable: Tesseract local o Claude Vision. | Python, YOLOv8, Tesseract, Claude Vision, Streamlit |
 | [ANCO – Inspección de lotes](https://github.com/ju26319/appiagerencia) | Aplicación de apoyo a inspección de conservas, clasificación de defectos y muestreo de calidad. | Python, Streamlit, IA, ISO 2859-1 |
 | [Raíces de Paz IA](https://github.com/ju26319/aplicacioncompetencia) | Experiencia interactiva con chatbot y guía por voz para una propuesta cultural. | Streamlit, IA, voz |
 | [Análisis de contaminación ambiental](https://github.com/ju26319/proyecto-contaminacion-ambiental) | Exploración de series temporales de SO₂ y comparación de modelos ARIMA y SimpleRNN. | Python, pandas, statsmodels, Keras |
